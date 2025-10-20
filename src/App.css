@@ -1,0 +1,27 @@
+.fira-code {
+  font-family: "Fira Code", monospace;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+}
+.links {
+  padding: 1rem 1.25rem;
+}
+.line {
+  width: 1px;
+  height: 20px;
+  border: 1px solid #949494;
+}
+.home-inform {
+  margin-top: 1rem;
+  height: 100%;
+}
+.homeTitle {
+  font-size: 2rem;
+}
+.hometext {
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
